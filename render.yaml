@@ -1,0 +1,14 @@
+# Render Blueprint: creates the web service + free PostgreSQL database in one click.
+services:
+  - type: web
+    name: isle-ride-taxi
+    runtime: docker
+    plan: free
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase: { name: isle-ride-db, property: connectionString }
+      - key: ADMIN_PASSWORD
+        sync: false            # you type this in the Render dashboard
+databases:
+  - name: isle-ride-db
+    plan: free
