@@ -5,6 +5,8 @@
  */
 require_once __DIR__ . '/db.php';
 
+ob_start();
+
 // Safer session cookie settings
 session_set_cookie_params([
     'lifetime' => 0,
