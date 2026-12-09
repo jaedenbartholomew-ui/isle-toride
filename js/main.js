@@ -116,7 +116,7 @@ document.addEventListener('DOMContentLoaded', () => {
       let score = 0;
       if (v.length >= 8) score++; if (/\d/.test(v)) score++; if (/[A-Z]/.test(v) && /[a-z]/.test(v)) score++; if (/[^A-Za-z0-9]/.test(v)) score++;
       bar.style.width = score * 25 + '%';
-      bar.style.background = ['#c8362b', '#c8362b', '#e0a100', '#2e9a4f', '#0c6b3d'][score];
+      bar.style.background = ['#c8362b', '#c8362b', '#925e06', '#8da432', '#365004'][score];
     });
   }
 
