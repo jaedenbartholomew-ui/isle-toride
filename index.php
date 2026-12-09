@@ -17,7 +17,7 @@ $testimonials = [
 <!-- ============ HERO SLIDER ============ -->
 <section class="hero" aria-roledescription="carousel" aria-label="Featured highlights">
   <div class="slides">
-    <article class="slide active" style="background-image:url('images/hero1.svg')" aria-roledescription="slide" aria-label="1 of 3">
+    <article class="slide active" style="background-image:url('images/beach-swings.jpg'); background-position:50% 45%" aria-roledescription="slide" aria-label="1 of 3">
       <div class="container slide-copy">
         <p class="rating">&#9733; 4.9 / 5 &middot; 700+ happy riders</p>
         <h1>Ride the Island in Comfort</h1>
@@ -25,7 +25,7 @@ $testimonials = [
         <a class="btn" href="bookings.php?action=new">Book a Ride</a>
       </div>
     </article>
-    <article class="slide" style="background-image:url('images/hero2.svg')" aria-roledescription="slide" aria-label="2 of 3">
+    <article class="slide" style="background-image:url('images/airport-sunset.jpg'); background-position:50% 62%" aria-roledescription="slide" aria-label="2 of 3">
       <div class="container slide-copy">
         <p class="rating">&#9733; Meet &amp; greet at the airport</p>
         <h1>Your Holiday Starts at Arrivals</h1>
@@ -33,7 +33,7 @@ $testimonials = [
         <a class="btn" href="services.php#transfers">See Transfers</a>
       </div>
     </article>
-    <article class="slide" style="background-image:url('images/hero3.svg')" aria-roledescription="slide" aria-label="3 of 3">
+    <article class="slide" style="background-image:url('images/pitons-coast.jpg'); background-position:50% 30%" aria-roledescription="slide" aria-label="3 of 3">
       <div class="container slide-copy">
         <p class="rating">&#9733; Day tours from $70</p>
         <h1>Discover the Most Beautiful Spots</h1>
@@ -84,7 +84,9 @@ $testimonials = [
     <div class="cards">
       <?php foreach ($rides as $r): ?>
       <article class="card reveal">
-        <div class="card-img theme-<?= (int)$r['theme'] ?>" role="img" aria-label="<?= e($r['name']) ?> illustration">
+        <?php $ph = ride_photo($r['name']); ?>
+        <div class="card-img theme-<?= (int)$r['theme'] ?><?= $ph ? ' has-photo' : '' ?>">
+          <?php if ($ph): ?><img src="images/<?= e($ph[0]) ?>" alt="<?= e($ph[1]) ?>" loading="lazy" style="object-position:<?= e($ph[2]) ?>"><?php endif; ?>
           <span class="chip"><?= $r['category'] === 'tour' ? 'Tour' : 'Transfer' ?></span>
         </div>
         <div class="card-body">

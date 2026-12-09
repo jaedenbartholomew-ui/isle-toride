@@ -16,7 +16,7 @@ $team = [['Dave M.', 'Founder & Head Driver', 'Started with one car in 2010.'],
     <p>Isle Ride Taxi began in 2010 with a single yellow car and a promise: <em>be on time, be kind and charge a fair price.</em> Today our team of 25 licensed drivers serves thousands of visitors and residents every year.</p>
     <p>We are a small business that treats every passenger like a neighbour, and that is why so many of our customers come back year after year.</p>
   </div>
-  <div class="about-art reveal" role="img" aria-label="Illustration of a yellow taxi on a coastal road"><img src="images/hero1.svg" alt="Yellow taxi driving along the coast"></div>
+  <div class="about-art reveal"><img src="images/waterfall-ginger.jpg" alt="Waterfall in the rainforest framed by red ginger flowers" loading="lazy"></div>
 </section>
 
 <section class="section section-tint">
