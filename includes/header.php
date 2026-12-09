@@ -11,6 +11,24 @@ $user       = current_user();
 $pageTitle  = $pageTitle  ?? SITE_NAME;
 $activePage = $activePage ?? '';
 $bodyClass  = $bodyClass  ?? '';
+/**
+ * ride_photo() - returns [file, alt text, CSS object-position] for a ride card,
+ * or null when a ride has no photo (the card then keeps its colour gradient).
+ */
+function ride_photo(string $rideName): ?array
+{
+    $photos = [
+        'Airport Transfer'        => ['airport-sunset.jpg',   'Aircraft at an airport gate at sunset',                 '50% 62%'],
+        'Hotel to Hotel'          => ['beach-swings.jpg',     'Rope swings hanging over a calm beach',                 '50% 18%'],
+        'Town Run'                => ['pitons-coast.jpg',     'Palm tree and beach hut on the coast below the Pitons', '85% 85%'],
+        'Night Out Ride'          => ['airport-sunset.jpg',   'Orange and blue dusk sky over the airport',             '50% 38%'],
+        'Island Highlights Tour'  => ['zipline.jpg',          'Visitor on a rainforest zip line wearing a pink helmet','50% 40%'],
+        'Half Day Beach Tour'     => ['beach-swings.jpg',     'Sandy beach with gentle waves',                         '50% 80%'],
+        'Rainforest & Waterfalls' => ['river-pool.jpg',       'Turquoise rock pool and small waterfall in the rainforest', '50% 55%'],
+        'Sunset Coast Tour'       => ['pitons-coast.jpg',     'Tall green peak above the sea with a yacht at sunset',  '50% 25%'],
+    ];
+    return $photos[$rideName] ?? null;
+}
 function nav_class(string $name, string $active): string
 {
     return $name === $active ? ' class="active" aria-current="page"' : '';
