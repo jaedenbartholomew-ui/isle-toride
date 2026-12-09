@@ -19,7 +19,9 @@ foreach (['transfer' => 'Taxi Transfers', 'tour' => 'Island Tours'] as $cat => $
   <div class="cards">
     <?php foreach ($g['rides'] as $r): ?>
     <article class="card reveal">
-      <div class="card-img theme-<?= (int)$r['theme'] ?>" role="img" aria-label="<?= e($r['name']) ?> illustration"></div>
+      <?php $ph = ride_photo($r['name']); ?>
+        <div class="card-img theme-<?= (int)$r['theme'] ?><?= $ph ? ' has-photo' : '' ?>">
+          <?php if ($ph): ?><img src="images/<?= e($ph[0]) ?>" alt="<?= e($ph[1]) ?>" loading="lazy" style="object-position:<?= e($ph[2]) ?>"><?php endif; ?></div>
       <div class="card-body">
         <h3><?= e($r['name']) ?></h3>
         <p class="meta">&#128339; <?= e($r['duration']) ?></p>
