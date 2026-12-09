@@ -66,12 +66,6 @@ $testimonials = [
     <p>Every driver is a local who loves sharing the best beaches, the tastiest roadside food and the stories behind the sights.</p>
     <a class="btn btn-outline" href="about.php">Learn More About Us</a>
   </div>
-  <ul class="stats reveal">
-    <li><strong data-count="15">0</strong><span>Years of service</span></li>
-    <li><strong data-count="12000">0</strong><span>Rides completed</span></li>
-    <li><strong data-count="25">0</strong><span>Local drivers</span></li>
-    <li><strong data-count="24">0</strong><span>Hours a day (24/7)</span></li>
-  </ul>
 </section>
 
 <!-- ============ POPULAR RIDES ============ -->
