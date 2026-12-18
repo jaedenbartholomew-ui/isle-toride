@@ -22,18 +22,7 @@
         <li><a href="contact.php">Contact Us</a></li>
       </ul>
     </nav>
-
-    <section aria-labelledby="f-news">
-      <h2 id="f-news">Newsletter</h2>
-      <p>Get ride deals and island tips. Save up to 20% on tours.</p>
-      <form action="subscribe.php" method="post" class="newsletter" novalidate>
-        <?= csrf_field() ?>
-        <label for="nl-email" class="sr-only">Email address</label>
-        <input id="nl-email" type="email" name="email" placeholder="you@email.com" required>
-        <button class="btn btn-small" type="submit">Subscribe</button>
-      </form>
-    </section>
-
+    
     <section aria-labelledby="f-contact">
       <h2 id="f-contact">Contact</h2>
       <address>
@@ -44,10 +33,8 @@
     </section>
   </div>
   <div class="container footer-bottom">
-    <p>&copy; <?= date('Y') ?> Isle Ride Taxi. A fictional business created for a web design course project.</p>
   </div>
 </footer>
-
 <button id="to-top" class="to-top" aria-label="Back to top" data-tip="Back to top">&uarr;</button>
 </body>
 </html>
