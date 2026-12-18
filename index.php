@@ -149,7 +149,6 @@ $testimonials = [
 <!-- ============ TOP DESTINATIONS (external links) ============ -->
 <section class="section container">
   <header class="section-head reveal">
-    <p class="eyebrow">Plan your trip</p>
     <h2>Handy Travel Links</h2>
   </header>
   <ul class="pills">
